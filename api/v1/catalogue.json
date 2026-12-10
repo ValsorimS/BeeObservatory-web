@@ -1,0 +1,1935 @@
+{
+  "schema_version": 1,
+  "scope": "public_citations_and_original_labels",
+  "limitations": "Original labels and checked citation metadata only. Title-topic links are navigation, not scientific evidence or species identification. Article evidence is not assessed; no veterinary, legal or treatment recommendations.",
+  "glossary": {
+    "schema_version": 1,
+    "release": "PHCVA277.0.0",
+    "license": "CC-BY-4.0",
+    "source": "https://app.pollinatorhub.eu/dataset-discovery/PHCVA277.0.0",
+    "doi": "https://doi.org/10.5281/zenodo.18005994",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "EU Pollinator Hub Controlled Vocabulary, v. 1.0; Michael Rubinigg, Gregor Sušanj, Gilles San Martin, Noa Simón Delso",
+    "records": [
+      {
+        "id": 1,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "1",
+            "text": "acacia"
+          },
+          {
+            "language": "en",
+            "row_id": "45",
+            "text": "false locust"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "25",
+            "text": "apiary"
+          },
+          {
+            "language": "en",
+            "row_id": "3240",
+            "text": "bee yard"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "28",
+            "text": "colony"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "33",
+            "text": "frame"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "38",
+            "text": "hive"
+          },
+          {
+            "language": "en",
+            "row_id": "3388",
+            "text": "beehive"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "46",
+            "text": "hive body"
+          },
+          {
+            "language": "en",
+            "row_id": "2896",
+            "text": "brood chamber"
+          },
+          {
+            "language": "en",
+            "row_id": "3125",
+            "text": "deep box"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "47",
+            "text": "super"
+          },
+          {
+            "language": "en",
+            "row_id": "17820",
+            "text": "honey chamber"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "57",
+            "text": "queen excluder"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "62",
+            "text": "foundation"
+          },
+          {
+            "language": "en",
+            "row_id": "3342",
+            "text": "comb foundation"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "67",
+            "text": "frame of drawn comb"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "77",
+            "text": "follower board"
+          },
+          {
+            "language": "en",
+            "row_id": "78",
+            "text": "division board"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "83",
+            "text": "frame feeder"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "89",
+            "text": "deep frame"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "90",
+            "text": "super-frame"
+          },
+          {
+            "language": "en",
+            "row_id": "91",
+            "text": "shallow frame"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "100",
+            "text": "Western Honey Bee"
+          },
+          {
+            "language": "en",
+            "row_id": "103",
+            "text": "honeybee"
+          },
+          {
+            "language": "en",
+            "row_id": "27781",
+            "text": "Apis mellifera"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "116",
+            "text": "pollen"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "118",
+            "text": "comb"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "123",
+            "text": "cell"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "132",
+            "text": "honey"
+          },
+          {
+            "language": "sk",
+            "row_id": "29467",
+            "text": "med"
+          },
+          {
+            "language": "cs",
+            "row_id": "29477",
+            "text": "med"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "137",
+            "text": "brood"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "142",
+            "text": "uncapped brood"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "143",
+            "text": "capped brood"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "158",
+            "text": "queen"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "163",
+            "text": "egg"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "173",
+            "text": "drone"
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "185",
+            "text": "drone brood"
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "192",
+            "text": "queen cell"
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "202",
+            "text": "uncapped queen cell"
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "203",
+            "text": "capped queen cell"
+          }
+        ]
+      },
+      {
+        "id": 35,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "212",
+            "text": "queen cell chewed at the bottom"
+          }
+        ]
+      },
+      {
+        "id": 36,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "217",
+            "text": "swarm"
+          }
+        ]
+      },
+      {
+        "id": 37,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "237",
+            "text": "swarm"
+          }
+        ]
+      },
+      {
+        "id": 38,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "247",
+            "text": "queenless"
+          }
+        ]
+      },
+      {
+        "id": 39,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "252",
+            "text": "queenright"
+          }
+        ]
+      },
+      {
+        "id": 40,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "257",
+            "text": "supersedure"
+          }
+        ]
+      },
+      {
+        "id": 41,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "262",
+            "text": "requeening by beekeeper"
+          }
+        ]
+      },
+      {
+        "id": 42,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "267",
+            "text": "worker bee"
+          },
+          {
+            "language": "en",
+            "row_id": "17956",
+            "text": "worker"
+          }
+        ]
+      },
+      {
+        "id": 44,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "124",
+            "text": "laying worker"
+          }
+        ]
+      },
+      {
+        "id": 45,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "219",
+            "text": "drone laying colony"
+          }
+        ]
+      },
+      {
+        "id": 46,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "218",
+            "text": "laying worker colony"
+          }
+        ]
+      },
+      {
+        "id": 48,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "306",
+            "text": "bee escape"
+          },
+          {
+            "language": "en",
+            "row_id": "3327",
+            "text": "escape board"
+          },
+          {
+            "language": "en",
+            "row_id": "3328",
+            "text": "super-clearer"
+          },
+          {
+            "language": "en",
+            "row_id": "3329",
+            "text": "clearer-board"
+          }
+        ]
+      },
+      {
+        "id": 50,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "316",
+            "text": "honey bee forage"
+          }
+        ]
+      },
+      {
+        "id": 51,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "321",
+            "text": "honey bee forage plant"
+          }
+        ]
+      },
+      {
+        "id": 63,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "326",
+            "text": "honey flow"
+          }
+        ]
+      },
+      {
+        "id": 64,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "332",
+            "text": "nucleus colony"
+          },
+          {
+            "language": "en",
+            "row_id": "333",
+            "text": "nuc"
+          }
+        ]
+      },
+      {
+        "id": 65,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "338",
+            "text": "nuc box"
+          },
+          {
+            "language": "en",
+            "row_id": "3406",
+            "text": "nucleus hive"
+          },
+          {
+            "language": "en",
+            "row_id": "3407",
+            "text": "nucleus box"
+          }
+        ]
+      },
+      {
+        "id": 69,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "359",
+            "text": "queen-cell cup"
+          },
+          {
+            "language": "en",
+            "row_id": "361",
+            "text": "acorn cup"
+          }
+        ]
+      },
+      {
+        "id": 71,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "373",
+            "text": "scattered brood pattern"
+          }
+        ]
+      },
+      {
+        "id": 72,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "3724",
+            "text": "nectar"
+          }
+        ]
+      },
+      {
+        "id": 73,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "3730",
+            "text": "honeydew"
+          }
+        ]
+      },
+      {
+        "id": 80,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "2929",
+            "text": "Varroa mite"
+          }
+        ]
+      },
+      {
+        "id": 88,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "2682",
+            "text": "acarine mite"
+          }
+        ]
+      },
+      {
+        "id": 104,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "2613",
+            "text": "Deformed Wing Virus"
+          },
+          {
+            "language": "en",
+            "row_id": "28009",
+            "text": "DWV"
+          }
+        ]
+      },
+      {
+        "id": 113,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "2664",
+            "text": "acarine disease"
+          },
+          {
+            "language": "en",
+            "row_id": "2665",
+            "text": "Isle of Wight disease"
+          }
+        ]
+      },
+      {
+        "id": 114,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "2930",
+            "text": "varroosis"
+          }
+        ]
+      },
+      {
+        "id": 116,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "4046",
+            "text": "Small hive beetle (Aethina tumida) infestation"
+          }
+        ]
+      },
+      {
+        "id": 117,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "378",
+            "text": "american foulbrood"
+          }
+        ]
+      },
+      {
+        "id": 118,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "3196",
+            "text": "European foulbrood"
+          }
+        ]
+      },
+      {
+        "id": 119,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "4057",
+            "text": "sac brood"
+          },
+          {
+            "language": "en",
+            "row_id": "17752",
+            "text": "pickled brood"
+          }
+        ]
+      },
+      {
+        "id": 121,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "3076",
+            "text": "chalk brood"
+          }
+        ]
+      },
+      {
+        "id": 122,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "4040",
+            "text": "stonebrood"
+          }
+        ]
+      },
+      {
+        "id": 123,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "4068",
+            "text": "nosemosis of honey bees"
+          },
+          {
+            "language": "en",
+            "row_id": "4920",
+            "text": "Nosema disease"
+          }
+        ]
+      },
+      {
+        "id": 126,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "2921",
+            "text": "beekeeping"
+          },
+          {
+            "language": "en",
+            "row_id": "25793",
+            "text": "apiculture"
+          }
+        ]
+      },
+      {
+        "id": 1100,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "3753",
+            "text": "dried scale"
+          },
+          {
+            "language": "en",
+            "row_id": "17766",
+            "text": "scale"
+          }
+        ]
+      },
+      {
+        "id": 1128,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "3943",
+            "text": "hive management"
+          },
+          {
+            "language": "en",
+            "row_id": "4874",
+            "text": "method of management"
+          },
+          {
+            "language": "en",
+            "row_id": "4875",
+            "text": "system of management"
+          }
+        ]
+      },
+      {
+        "id": 1159,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "2854",
+            "text": "beeswax"
+          }
+        ]
+      },
+      {
+        "id": 1161,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "4157",
+            "text": "royal jelly"
+          }
+        ]
+      },
+      {
+        "id": 1162,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "4138",
+            "text": "propolis"
+          }
+        ]
+      },
+      {
+        "id": 1163,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "4163",
+            "text": "pollen pellet"
+          },
+          {
+            "language": "en",
+            "row_id": "5178",
+            "text": "pollen load"
+          }
+        ]
+      },
+      {
+        "id": 1164,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "2843",
+            "text": "bee bread"
+          }
+        ]
+      },
+      {
+        "id": 1168,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "4192",
+            "text": "swarm control"
+          }
+        ]
+      },
+      {
+        "id": 1172,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "4215",
+            "text": "honey bottling tank"
+          }
+        ]
+      },
+      {
+        "id": 1181,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "4266",
+            "text": "honey bottling tank with sloping floor"
+          }
+        ]
+      },
+      {
+        "id": 1186,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "4277",
+            "text": "hive management equipment"
+          }
+        ]
+      },
+      {
+        "id": 1187,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "4300",
+            "text": "automatic bee sweeper"
+          }
+        ]
+      },
+      {
+        "id": 1191,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "2990",
+            "text": "migratory beekeeping"
+          }
+        ]
+      },
+      {
+        "id": 1203,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "4387",
+            "text": "gravity clarifier"
+          }
+        ]
+      },
+      {
+        "id": 1206,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "4423",
+            "text": "hive product processing equipment"
+          }
+        ]
+      },
+      {
+        "id": 1210,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "4525",
+            "text": "hive remote sensing system"
+          }
+        ]
+      },
+      {
+        "id": 1212,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "4415",
+            "text": "remote hive scale"
+          }
+        ]
+      },
+      {
+        "id": 2856,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "3558",
+            "text": "uncapping tray"
+          }
+        ]
+      },
+      {
+        "id": 2861,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "3583",
+            "text": "honey decrystallization device"
+          }
+        ]
+      },
+      {
+        "id": 2862,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "3588",
+            "text": "honey heating tank"
+          }
+        ]
+      },
+      {
+        "id": 2863,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "3593",
+            "text": "honey decrystallization and sieving device"
+          }
+        ]
+      },
+      {
+        "id": 2864,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "3598",
+            "text": "Melitherm"
+          }
+        ]
+      },
+      {
+        "id": 2865,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "3603",
+            "text": "honey decrystallization coil"
+          }
+        ]
+      },
+      {
+        "id": 2866,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "3608",
+            "text": "honey heating cabinet"
+          }
+        ]
+      },
+      {
+        "id": 2870,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "3630",
+            "text": "honey blending machine"
+          }
+        ]
+      },
+      {
+        "id": 2888,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "3215",
+            "text": "extractor"
+          }
+        ]
+      },
+      {
+        "id": 2889,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "3735",
+            "text": "honey extracting equipment"
+          }
+        ]
+      },
+      {
+        "id": 2893,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "3761",
+            "text": "tangential basket"
+          }
+        ]
+      },
+      {
+        "id": 2894,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "3768",
+            "text": "radial basket"
+          }
+        ]
+      },
+      {
+        "id": 2895,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "3774",
+            "text": "hybrid basket"
+          }
+        ]
+      },
+      {
+        "id": 2896,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "3780",
+            "text": "self-turning cassettes"
+          }
+        ]
+      },
+      {
+        "id": 2897,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "3787",
+            "text": "manual drive extractor"
+          }
+        ]
+      },
+      {
+        "id": 2898,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "3794",
+            "text": "electric bottom drive extractor"
+          }
+        ]
+      },
+      {
+        "id": 2899,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "3801",
+            "text": "electric top drive extractor"
+          }
+        ]
+      },
+      {
+        "id": 2904,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "3833",
+            "text": "honey extraction line"
+          }
+        ]
+      },
+      {
+        "id": 2911,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "3906",
+            "text": "wax melter"
+          },
+          {
+            "language": "en",
+            "row_id": "17917",
+            "text": "wax extractor"
+          }
+        ]
+      },
+      {
+        "id": 2912,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "3289",
+            "text": "cappings"
+          },
+          {
+            "language": "en",
+            "row_id": "3290",
+            "text": "wax cappings"
+          }
+        ]
+      },
+      {
+        "id": 2922,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "3976",
+            "text": "hive tool"
+          }
+        ]
+      },
+      {
+        "id": 2923,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "3984",
+            "text": "smoker"
+          }
+        ]
+      },
+      {
+        "id": 2927,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "4007",
+            "text": "uncapping knife"
+          }
+        ]
+      },
+      {
+        "id": 2928,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "3264",
+            "text": "bee brush"
+          }
+        ]
+      },
+      {
+        "id": 2929,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "4017",
+            "text": "frame grip"
+          }
+        ]
+      },
+      {
+        "id": 2932,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "3179",
+            "text": "entrance reducer"
+          },
+          {
+            "language": "en",
+            "row_id": "3180",
+            "text": "adjustable entrance"
+          }
+        ]
+      },
+      {
+        "id": 2937,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "4039",
+            "text": "honey pail"
+          }
+        ]
+      },
+      {
+        "id": 2941,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "3364",
+            "text": "brood frame"
+          }
+        ]
+      },
+      {
+        "id": 2942,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "3052",
+            "text": "travelling cage"
+          },
+          {
+            "language": "en",
+            "row_id": "3053",
+            "text": "queen mailing cage"
+          }
+        ]
+      },
+      {
+        "id": 2949,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "4129",
+            "text": "queen cupula"
+          },
+          {
+            "language": "en",
+            "row_id": "17629",
+            "text": "queen-cell cup"
+          }
+        ]
+      },
+      {
+        "id": 2950,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "4135",
+            "text": "mating nuc"
+          },
+          {
+            "language": "en",
+            "row_id": "4945",
+            "text": "mating nucleus"
+          }
+        ]
+      },
+      {
+        "id": 2952,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "4152",
+            "text": "general beekeeping equipment"
+          }
+        ]
+      },
+      {
+        "id": 2955,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "4164",
+            "text": "general hive product processing equipment"
+          }
+        ]
+      },
+      {
+        "id": 2956,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "4169",
+            "text": "hive product harvesting equipment"
+          }
+        ]
+      },
+      {
+        "id": 2985,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "2617",
+            "text": "pollinization"
+          },
+          {
+            "language": "en",
+            "row_id": "2634",
+            "text": "pollination"
+          }
+        ]
+      },
+      {
+        "id": 2987,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "2970",
+            "text": "beekeeper"
+          },
+          {
+            "language": "en",
+            "row_id": "2971",
+            "text": "apiarist"
+          },
+          {
+            "language": "en",
+            "row_id": "2972",
+            "text": "beeman"
+          }
+        ]
+      },
+      {
+        "id": 3190,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "394",
+            "text": "Field peas, beans and sweet lupins"
+          },
+          {
+            "language": "cs",
+            "row_id": "572",
+            "text": "Hrách polní, bob polní a sladká lupina"
+          },
+          {
+            "language": "sk",
+            "row_id": "2352",
+            "text": "Hrach poľný, fazuľa a vlčí bôb"
+          }
+        ]
+      },
+      {
+        "id": 3197,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "401",
+            "text": "Rape and turnip rape seeds"
+          },
+          {
+            "language": "cs",
+            "row_id": "579",
+            "text": "Řepka a řepice na semeno"
+          },
+          {
+            "language": "sk",
+            "row_id": "2359",
+            "text": "Semená repky olejnej a repice"
+          }
+        ]
+      },
+      {
+        "id": 3198,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "402",
+            "text": "Sunflower seed"
+          },
+          {
+            "language": "cs",
+            "row_id": "580",
+            "text": "Slunečnice na semeno"
+          },
+          {
+            "language": "sk",
+            "row_id": "2360",
+            "text": "Slnečnicové semená"
+          }
+        ]
+      },
+      {
+        "id": 3199,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "403",
+            "text": "Soya"
+          },
+          {
+            "language": "cs",
+            "row_id": "581",
+            "text": "Sója"
+          },
+          {
+            "language": "sk",
+            "row_id": "2361",
+            "text": "Sója"
+          }
+        ]
+      },
+      {
+        "id": 3200,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "404",
+            "text": "Linseed (oilflax)"
+          },
+          {
+            "language": "cs",
+            "row_id": "582",
+            "text": "Len setý olejný"
+          },
+          {
+            "language": "sk",
+            "row_id": "2362",
+            "text": "Ľanové semeno (oilflax)"
+          }
+        ]
+      },
+      {
+        "id": 3209,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "413",
+            "text": "Aromatic, medicinal and culinary plants"
+          },
+          {
+            "language": "cs",
+            "row_id": "591",
+            "text": "Aromatické, léčivé a kořeninové rostliny"
+          },
+          {
+            "language": "sk",
+            "row_id": "2371",
+            "text": "Aromatické, liečivé a kulinárske rastliny"
+          }
+        ]
+      },
+      {
+        "id": 3214,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "418",
+            "text": "Leguminous plants harvested green"
+          },
+          {
+            "language": "cs",
+            "row_id": "596",
+            "text": "Luskoviny na zeleno"
+          },
+          {
+            "language": "sk",
+            "row_id": "2376",
+            "text": "Strukoviny zberané za zelena"
+          }
+        ]
+      },
+      {
+        "id": 3218,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "422",
+            "text": "Fresh vegetables (including melons) and strawberries"
+          },
+          {
+            "language": "cs",
+            "row_id": "600",
+            "text": "Čerstvá zelenina (včetně melounů) a jahody"
+          },
+          {
+            "language": "sk",
+            "row_id": "2380",
+            "text": "Čerstvá zelenina (vrátane melónov) a jahody"
+          }
+        ]
+      },
+      {
+        "id": 3221,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "425",
+            "text": "Flowers and ornamental plants (excluding nurseries)"
+          },
+          {
+            "language": "cs",
+            "row_id": "603",
+            "text": "Květiny a okrasné rostliny (kromě školek)"
+          },
+          {
+            "language": "sk",
+            "row_id": "2383",
+            "text": "Kvetiny a okrasné rastliny (s výnimkou škôlok)"
+          }
+        ]
+      },
+      {
+        "id": 3225,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "429",
+            "text": "Permanent grassland"
+          },
+          {
+            "language": "cs",
+            "row_id": "607",
+            "text": "Trvalé travní porosty"
+          },
+          {
+            "language": "sk",
+            "row_id": "2387",
+            "text": "Trvalý trávny porast"
+          }
+        ]
+      },
+      {
+        "id": 3226,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "430",
+            "text": "Pasture and meadow, excluding rough grazings"
+          },
+          {
+            "language": "cs",
+            "row_id": "608",
+            "text": "Pastviny a louky kromě extenzivních pastvin"
+          },
+          {
+            "language": "sk",
+            "row_id": "2388",
+            "text": "Pasienky a lúky s výnimkou extenzívnych pasienkov"
+          }
+        ]
+      },
+      {
+        "id": 3230,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "434",
+            "text": "Fruits, berries and nuts (excluding citrus fruits, grapes and strawberries)"
+          },
+          {
+            "language": "cs",
+            "row_id": "612",
+            "text": "Ovoce, bobuloviny a skořápkové ovoce (kromě citrusových plodů, hroznů a jahod)"
+          },
+          {
+            "language": "sk",
+            "row_id": "2392",
+            "text": "Ovocie, bobuľové ovocie a orechy (okrem citrusového ovocia, hrozna a jahôd)"
+          }
+        ]
+      },
+      {
+        "id": 3231,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "435",
+            "text": "Pome fruits"
+          },
+          {
+            "language": "cs",
+            "row_id": "613",
+            "text": "Jádrové ovoce"
+          },
+          {
+            "language": "sk",
+            "row_id": "2393",
+            "text": "Jadrové ovocie"
+          }
+        ]
+      },
+      {
+        "id": 3232,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "436",
+            "text": "Stone fruits"
+          },
+          {
+            "language": "cs",
+            "row_id": "614",
+            "text": "Peckové ovoce"
+          },
+          {
+            "language": "sk",
+            "row_id": "2394",
+            "text": "Kôstkové ovocie"
+          }
+        ]
+      },
+      {
+        "id": 3234,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "438",
+            "text": "Berries (excluding strawberries)"
+          },
+          {
+            "language": "cs",
+            "row_id": "616",
+            "text": "Bobuloviny (kromě jahod)"
+          },
+          {
+            "language": "sk",
+            "row_id": "2396",
+            "text": "Bobuľové ovocie (okrem jahôd)"
+          }
+        ]
+      },
+      {
+        "id": 3235,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "439",
+            "text": "Nuts"
+          },
+          {
+            "language": "cs",
+            "row_id": "617",
+            "text": "Skořápkové ovoce"
+          },
+          {
+            "language": "sk",
+            "row_id": "2397",
+            "text": "Orechy"
+          }
+        ]
+      },
+      {
+        "id": 3267,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "4450",
+            "text": "Eastern honey bee"
+          },
+          {
+            "language": "en",
+            "row_id": "24785",
+            "text": "Apis cerana"
+          }
+        ]
+      },
+      {
+        "id": 3278,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "4741",
+            "text": "frame type"
+          }
+        ]
+      },
+      {
+        "id": 3284,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "22659",
+            "text": "pollinator"
+          }
+        ]
+      },
+      {
+        "id": 3300,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "4600",
+            "text": "sting"
+          }
+        ]
+      },
+      {
+        "id": 3301,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "2695",
+            "text": "acid gland"
+          }
+        ]
+      },
+      {
+        "id": 3394,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "26722",
+            "text": "development"
+          }
+        ]
+      },
+      {
+        "id": 3933,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "17644",
+            "text": "play cup"
+          }
+        ]
+      },
+      {
+        "id": 3935,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "17712",
+            "text": "requeening by bees"
+          }
+        ]
+      },
+      {
+        "id": 3936,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "17872",
+            "text": "uncapping fork"
+          }
+        ]
+      },
+      {
+        "id": 4105,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "18135",
+            "text": "invertase"
+          },
+          {
+            "language": "en",
+            "row_id": "29567",
+            "text": "alpha-glucosidase"
+          },
+          {
+            "language": "en",
+            "row_id": "29568",
+            "text": "maltase"
+          }
+        ]
+      },
+      {
+        "id": 7320,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "21486",
+            "text": "honey yield"
+          }
+        ]
+      },
+      {
+        "id": 8022,
+        "labels": [
+          {
+            "language": "en",
+            "row_id": "24741",
+            "text": "bar"
+          }
+        ]
+      }
+    ]
+  },
+  "research": {
+    "schema_version": 1,
+    "release": "2026-12-10-pilot",
+    "source": "https://openalex.org/",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "license_evidence": "https://help.openalex.org/data/licenses/",
+    "records": [
+      {
+        "id": "W7247705508",
+        "title": "Molecular Detection of Lotmaria passim in Honey Bees and Associated Varroa destructor Mites",
+        "doi": "10.3390/pathogens15121273",
+        "date": "2026-12-05",
+        "journal": "Pathogens",
+        "publisher": "https://www.mdpi.com/2076-0817/15/12/1273",
+        "topic": "health",
+        "language": "en",
+        "metadata_status": "citation_verified",
+        "evidence_status": "not_assessed"
+      },
+      {
+        "id": "W7242567747",
+        "title": "Immunity-, Detoxification-, and Nutrition-Associated Gene Expression in Honey Bees from Two Contrasting Agroecosystems",
+        "doi": "10.3390/agriculture16232675",
+        "date": "2026-12-04",
+        "journal": "Agriculture",
+        "publisher": "https://www.mdpi.com/2077-0472/16/23/2675",
+        "topic": "environment",
+        "language": "en",
+        "metadata_status": "citation_verified",
+        "evidence_status": "not_assessed"
+      },
+      {
+        "id": "W7233939587",
+        "title": "WingNet: Automated Honey Bee Lineage Screening from Wing Images",
+        "doi": "10.3390/insects17111196",
+        "date": "2026-11-16",
+        "journal": "Insects",
+        "publisher": "https://www.mdpi.com/2075-4450/17/11/1196",
+        "topic": "technology",
+        "language": "en",
+        "metadata_status": "citation_verified",
+        "evidence_status": "not_assessed"
+      },
+      {
+        "id": "W7226036871",
+        "title": "Air-Based Monitoring of Honey Bee Colony Diseases Using In-Hive Sensing and Machine Learning: System Overview and Laboratory Validation",
+        "doi": "10.3390/s26227162",
+        "date": "2026-11-13",
+        "journal": "Sensors",
+        "publisher": "https://www.mdpi.com/1424-8220/26/22/7162",
+        "topic": "technology",
+        "language": "en",
+        "metadata_status": "citation_verified",
+        "evidence_status": "not_assessed"
+      }
+    ]
+  },
+  "topic_links": [
+    {
+      "publication": "W7247705508",
+      "concept": 19,
+      "label": "honeybee",
+      "matched": "Honey Bees",
+      "kind": "title_topic"
+    },
+    {
+      "publication": "W7242567747",
+      "concept": 19,
+      "label": "honeybee",
+      "matched": "Honey Bees",
+      "kind": "title_topic"
+    },
+    {
+      "publication": "W7233939587",
+      "concept": 19,
+      "label": "honeybee",
+      "matched": "Honey Bee",
+      "kind": "title_topic"
+    },
+    {
+      "publication": "W7226036871",
+      "concept": 19,
+      "label": "honeybee",
+      "matched": "Honey Bee",
+      "kind": "title_topic"
+    },
+    {
+      "publication": "W7247705508",
+      "concept": 80,
+      "label": "Varroa mite",
+      "matched": "Varroa destructor",
+      "kind": "title_topic"
+    },
+    {
+      "publication": "W7226036871",
+      "concept": 6,
+      "label": "colony",
+      "matched": "Colony",
+      "kind": "title_topic"
+    },
+    {
+      "publication": "W7226036871",
+      "concept": 8,
+      "label": "hive",
+      "matched": "Hive",
+      "kind": "title_topic"
+    }
+  ]
+}
