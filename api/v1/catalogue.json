@@ -1825,7 +1825,7 @@
   },
   "research": {
     "schema_version": 1,
-    "release": "2026-12-10-pilot",
+    "release": "2026-12-10-r2",
     "source": "https://openalex.org/",
     "license": "CC0-1.0",
     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -1856,6 +1856,18 @@
         "evidence_status": "not_assessed"
       },
       {
+        "id": "W7151074747",
+        "title": "Amitraz resistance in French Varroa destructor populations: geographic distribution, association with N87S, and temporal changes in resistance phenotype under changing treatment management",
+        "doi": "10.1007/s10493-026-01205-z",
+        "date": "2026-11-26",
+        "journal": "Experimental and Applied Acarology",
+        "publisher": "https://link.springer.com/article/10.1007/s10493-026-01205-z",
+        "topic": "health",
+        "language": "en",
+        "metadata_status": "citation_verified",
+        "evidence_status": "not_assessed"
+      },
+      {
         "id": "W7233939587",
         "title": "WingNet: Automated Honey Bee Lineage Screening from Wing Images",
         "doi": "10.3390/insects17111196",
@@ -1866,6 +1878,19 @@
         "language": "en",
         "metadata_status": "citation_verified",
         "evidence_status": "not_assessed"
+      },
+      {
+        "id": "W7167800985",
+        "title": "Modeling associations between migratory movements and seasonal honey bee colony survival: a machine-learning approach with big data",
+        "doi": "10.1038/s41598-026-78956-7",
+        "date": "2026-11-14",
+        "journal": "Scientific Reports",
+        "publisher": "https://www.nature.com/articles/s41598-026-78956-7",
+        "topic": "environment",
+        "language": "en",
+        "metadata_status": "citation_verified",
+        "evidence_status": "not_assessed",
+        "publication_stage": "accepted_early_version"
       },
       {
         "id": "W7226036871",
@@ -1904,6 +1929,13 @@
       "kind": "title_topic"
     },
     {
+      "publication": "W7167800985",
+      "concept": 19,
+      "label": "honeybee",
+      "matched": "honey bee",
+      "kind": "title_topic"
+    },
+    {
       "publication": "W7226036871",
       "concept": 19,
       "label": "honeybee",
@@ -1915,6 +1947,20 @@
       "concept": 80,
       "label": "Varroa mite",
       "matched": "Varroa destructor",
+      "kind": "title_topic"
+    },
+    {
+      "publication": "W7151074747",
+      "concept": 80,
+      "label": "Varroa mite",
+      "matched": "Varroa destructor",
+      "kind": "title_topic"
+    },
+    {
+      "publication": "W7167800985",
+      "concept": 6,
+      "label": "colony",
+      "matched": "colony",
       "kind": "title_topic"
     },
     {
