@@ -1825,12 +1825,36 @@
   },
   "research": {
     "schema_version": 1,
-    "release": "2026-12-10-r2",
+    "release": "2026-12-11-r1",
     "source": "https://openalex.org/",
     "license": "CC0-1.0",
     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
     "license_evidence": "https://help.openalex.org/data/licenses/",
     "records": [
+      {
+        "id": "W7249833491",
+        "title": "Nocturnal flower visitation a minor contribution to apple pollination in two New Zealand orchards",
+        "doi": "10.1007/s11829-026-10308-8",
+        "date": "2026-12-09",
+        "journal": "Arthropod-Plant Interactions",
+        "publisher": "https://link.springer.com/article/10.1007/s11829-026-10308-8",
+        "topic": "environment",
+        "language": "en",
+        "metadata_status": "citation_verified",
+        "evidence_status": "not_assessed"
+      },
+      {
+        "id": "W7249859974",
+        "title": "A Global Inventory of AI-Ready Datasets for Insect Pollinators: A Scoping Review",
+        "doi": "10.3390/insects17121288",
+        "date": "2026-12-09",
+        "journal": "Insects",
+        "publisher": "https://www.mdpi.com/2075-4450/17/12/1288",
+        "topic": "technology",
+        "language": "en",
+        "metadata_status": "citation_verified",
+        "evidence_status": "not_assessed"
+      },
       {
         "id": "W7247705508",
         "title": "Molecular Detection of Lotmaria passim in Honey Bees and Associated Varroa destructor Mites",
